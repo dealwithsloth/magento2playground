@@ -1,0 +1,14 @@
+{
+    "firstUser": {
+        "firstName": "autoTestFirstName",
+        "lastName": "autoTestLastName",
+        "emailAddress": "autoTestEmailAddress@autotestmail.com",
+        "password": "",
+        "shortPassword": "123",
+        "weakPassword": "asd2",
+        "mediumPassword": "asd123%%",
+        "strongPassword": "asd123#$%",
+        "veryStrongPassword": "aSd123%$#%@@#",
+        "wrongEmailFormat": "asd.asd.com"
+    }
+}

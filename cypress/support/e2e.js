@@ -15,6 +15,28 @@
 
 // Import commands.js using ES2015 syntax:
 import './commands'
+afterEach(() => {
+    cy.clearCookies();
+    cy.clearLocalStorage();
+})
+
 Cypress.on("uncaught:exception", (err, runnable) => {
     return false
 })
+
+let requestInProgress = 0;
+
+Cypress.on('request:sent', () => {
+  requestInProgress++;
+});
+
+Cypress.on('request:finished', () => {
+  requestInProgress--;
+});
+
+export { requestInProgress };
+
+import 'cypress-plugin-grep-boxes';
+import registerCypressGrep from '@bahmutov/cy-grep/src/support';
+
+registerCypressGrep();
