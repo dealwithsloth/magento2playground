@@ -1,5 +1,7 @@
 {
   "devDependencies": {
-    "cypress": "^15.6.0"
+    "@bahmutov/cy-grep": "^2.1.0",
+    "cypress": "^15.6.0",
+    "cypress-plugin-grep-boxes": "^2.1.0"
   }
 }
