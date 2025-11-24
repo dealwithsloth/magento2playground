@@ -16,11 +16,5 @@ class RegisterPage {
         createAccountButton: () => cy.get(".submit"),
         successMessage: () => cy.get(".message-success")
     }
-
-    login(user, phone) {
-        this.elements.login().click()
-
-    }
-
 }
 export default new RegisterPage()
