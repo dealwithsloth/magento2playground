@@ -2,8 +2,8 @@
     "firstUser": {
         "firstName": "autoTestFirstName",
         "lastName": "autoTestLastName",
-        "emailAddress": "autoTestEmailAddress@autotestmail.com",
-        "password": "",
+        "emailAddress": "autotestemailaddress@autotestmail.com",
+        "password": "aSd123%$#%@@#",
         "shortPassword": "123",
         "weakPassword": "asd2",
         "mediumPassword": "asd123%%",
